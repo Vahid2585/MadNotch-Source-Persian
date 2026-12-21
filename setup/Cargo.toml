@@ -1,0 +1,16 @@
+[package]
+name = "madnotch-setup"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+tao = { version = "0.38", default-features = false, features = ["rwh_06"] }
+wry = "0.58"
+windows.workspace = true
+
+[features]
+# Hanya untuk tes otomatis: port debug 9334 dan semua hasil diarahkan ke folder/kunci tes.
+devport = []
+
+[build-dependencies]
+winresource = "0.1"
