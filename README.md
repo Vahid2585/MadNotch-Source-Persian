@@ -1,3 +1,10 @@
+## دانلود / Download
+
+### [⬇️ دانلود MadNotch برای ویندوز / Download for Windows](https://github.com/Vahid2585/MadNotch-Source-Persian/releases/latest/download/MadNotch-Setup.exe)
+
+Windows 10/11 (64-bit) | فارسی، Türkçe، Azərbaycanca
+
+---
 <p align="center"><img src="assets/icon.png" width="112" alt="MadNotch icon"></p>
 
 <h1 align="center">MadNotch</h1>
